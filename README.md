@@ -27,4 +27,4 @@ This report documents the enumeration and vulnerability analysis activities carr
 ```[cite: 5]
 
 ## Conclusion
-Through Lab C5 on Metasploitable 2 (`192.168.56.102`), I learned how active port, service, OS, and protocol enumeration (across FTP, SMB, NFS, RPC, SMTP, NetBIOS, and Finger) exposes system details and misconfigurations—and how to document those findings clearly with visual proof in `README.md`.
+Through Lab C5 on Metasploitable 2 (`192.168.56.102`), I learned how active port, service, OS, and protocol enumeration (across FTP, SMB, NFS, RPC, SMTP, NetBIOS, and Finger) exposes system details and misconfigurations and how to document those findings clearly with visual proof in `README.md`.
